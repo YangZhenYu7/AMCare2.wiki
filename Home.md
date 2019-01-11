@@ -4,6 +4,9 @@ Welcome to the AMCare2 wiki!
  ![](https://segmentfault.com/img/remote/1460000007503498?w=600&h=400)
 
 # Resource
+* Node.js
+  * Node.js Tutorial for Beginners: Learn Node in 1 Hour | Mosh https://www.youtube.com/watch?v=TlB_eWDSMt4&t=3048s
+
 * Electron
    * debug https://electronjs.org/docs/tutorial/application-debugging
    * summary  https://segmentfault.com/a/1190000007503495
